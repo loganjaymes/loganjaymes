@@ -2,6 +2,5 @@
 
 # about
 <p>
-  4th year CS @ UF (December 2026) </br>
-  graphic design lead @ UF AES 
+  fan of embedded/systems, cybersecurity, and audio
 </p>
